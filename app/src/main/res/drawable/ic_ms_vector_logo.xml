@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle glow -->
+    <path
+        android:pathData="M54,54m-42,0a42,42 0,1,1 84,0a42,42 0,1,1 -84,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="12"
+                android:startY="12"
+                android:endX="96"
+                android:endY="96"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0066FF" />
+                <item android:offset="1.0" android:color="#00D2FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upward Trend Line in Background of Emblem -->
+    <path
+        android:pathData="M24,70 L40,54 L52,64 L72,40 L84,40 L84,52"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Letter 'M' -->
+    <path
+        android:pathData="M28,68 L28,40 L40,54 L52,40 L52,68"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Letter 'S' and Bullish Arrow -->
+    <path
+        android:pathData="M78,44 C78,40 73,38 67,38 C60,38 57,42 57,47 C57,55 77,53 77,61 C77,67 71,70 65,70 C58,70 55,66 55,61"
+        android:strokeWidth="5"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Candlestick accents on top right -->
+    <path
+        android:pathData="M85,32 L85,46 M83,35 L87,35 L87,43 L83,43 Z"
+        android:fillColor="#00E676"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E676" />
+</vector>

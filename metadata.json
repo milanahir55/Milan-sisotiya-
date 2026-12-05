@@ -1,0 +1,6 @@
+{
+  "name": "MS Trading",
+  "description": "Professional Indian stock-market trading and investing platform with real market data feeds, interactive candlestick charts, paper trading, and multi-language support (Gujarati, Hindi, English).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
